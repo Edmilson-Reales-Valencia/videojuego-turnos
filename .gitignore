@@ -1,0 +1,24 @@
+# Dependencias y archivos compilados
+**/node_modules/
+**/dist/
+**/coverage/
+*.tsbuildinfo
+
+# Variables y secretos locales
+.env
+.env.*
+!.env.example
+
+# Registros
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Editor y sistema operativo
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

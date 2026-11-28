@@ -1,0 +1,114 @@
+#root { min-height: 100vh; }
+.page-shell { width: min(1080px, calc(100% - 44px)); margin: auto; }
+.topbar { height: 78px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #2a302d; }
+.brand { color: #e8bd72; letter-spacing: .14em; font-size: 12px; font-weight: 700; text-decoration: none; display: flex; gap: 10px; align-items: center; }
+.brand-mark { font-size: 23px; }
+.top-note, .muted { color: #a1a39b; font-size: 13px; }
+.intro { padding: 64px 0 34px; max-width: 560px; }
+.eyebrow { color: #d7a958; font-size: 10px; font-weight: 700; letter-spacing: .19em; margin: 0 0 10px; }
+h1, h2, h3, p { margin-top: 0; }
+h1 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(42px, 7vw, 72px); line-height: 1.02; letter-spacing: -.04em; margin: 0; }
+h1 em { color: #d9ad67; font-weight: 600; }
+.intro-copy { color: #a1a39b; line-height: 1.7; max-width: 410px; margin: 20px 0 0; font-size: 14px; }
+.auth-card, .welcome-card { background: #191e1c; border: 1px solid #333a34; border-radius: 9px; padding: 29px; }
+.auth-card { width: min(100%, 460px); margin: 12px auto 80px; }
+.card-heading, .welcome-card, .section-title { display: flex; align-items: center; justify-content: space-between; }
+.card-heading h2, .welcome-card h2, .section-title h2 { font-family: 'Playfair Display', Georgia, serif; margin: 0; font-size: 27px; }
+.seal { width: 40px; height: 40px; border: 1px solid #665337; color: #d9ad67; display: grid; place-items: center; border-radius: 50%; font-size: 20px; }
+.form-stack { display: grid; gap: 17px; margin-top: 27px; }
+label { display: grid; gap: 8px; color: #d3d2c9; font-size: 12px; font-weight: 600; }
+input, select { width: 100%; color: #f4eee3; background: #111514; border: 1px solid #3a413b; border-radius: 5px; padding: 12px 13px; outline: none; }
+input::placeholder { color: #6e746e; }
+input:focus, select:focus { border-color: #c49750; box-shadow: 0 0 0 2px #c4975022; }
+.password-input-wrap { position: relative; }
+.password-input-wrap input { padding-right: 76px; }
+.password-toggle { position: absolute; top: 50%; right: 10px; transform: translateY(-50%); padding: 5px; color: #e1ba78; border: 0; background: transparent; font-size: 11px; font-weight: 700; }
+.password-toggle:hover { color: #f1d093; text-decoration: underline; }
+.button { border: 0; border-radius: 5px; padding: 12px 16px; font-size: 12px; font-weight: 700; transition: transform .15s, background .15s; }
+.button:hover { transform: translateY(-1px); }
+.primary { color: #1c1b16; background: #d9ad67; }
+.primary:hover { background: #ebc681; }
+.primary span { margin-left: 8px; font-size: 16px; }
+.switch-mode { color: #979b93; text-align: center; font-size: 12px; margin: 20px 0 0; }
+.switch-mode button { color: #e1ba78; border: 0; background: none; font-weight: 700; padding: 4px; }
+.notice { padding: 12px 15px; margin: 0 auto 18px; border-radius: 5px; font-size: 13px; }
+.success { color: #c8e2c4; background: #1c3025; border: 1px solid #36563e; }
+.failure { color: #ffd1c7; background: #351f1c; border: 1px solid #70423a; }
+.failure span { display: block; color: #c39b91; font-size: 11px; margin-top: 4px; }
+.dashboard { margin-bottom: 78px; }
+.welcome-card { margin-top: 13px; }
+.profile-actions { display: flex; flex-wrap: wrap; gap: 9px; }
+.profile-form { display: grid; grid-template-columns: 1fr 1fr auto; align-items: end; gap: 12px; margin-top: 10px; padding: 18px; background: #191e1c; border: 1px solid #303730; border-radius: 7px; }
+.profile-form .button { min-height: 42px; }
+.welcome-card h2 { margin-bottom: 6px; }
+.welcome-card .muted { margin: 0; }
+.subtle { color: #d8d4c9; border: 1px solid #454a43; background: transparent; }
+.subtle:hover { background: #252b27; }
+.stats-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; margin: 15px 0 48px; }
+.stat { background: #191e1c; border: 1px solid #303730; border-radius: 6px; padding: 16px 18px; }
+.stat span, .health-label, .level { color: #a6a69c; font-size: 9px; letter-spacing: .12em; }
+.stat strong { display: block; margin-top: 7px; font: 600 29px 'Playfair Display', Georgia, serif; color: #e1ba78; }
+.section-title { margin-bottom: 19px; }
+.create-form { display: grid; grid-template-columns: 1.5fr 1fr auto; align-items: end; gap: 12px; padding: 18px; border: 1px solid #303730; border-radius: 7px; background: #191e1c; }
+.create-form .button { min-height: 42px; }
+.empty-state { text-align: center; padding: 48px 15px; color: #b4b5aa; border-bottom: 1px solid #292f2b; }
+.empty-state > span { font-size: 28px; color: #d3a85e; }
+.empty-state p { margin: 10px 0 4px; color: #e4dfd4; }
+.empty-state small { color: #8e938c; }
+.character-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; margin-top: 18px; }
+.character-card { background: #191e1c; border: 1px solid #333a34; border-radius: 7px; padding: 19px; }
+.character-top { display: flex; align-items: center; justify-content: space-between; }
+.class-icon { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; color: #e1ba78; background: #352e21; font-size: 18px; }
+.character-card h3 { font: 600 23px 'Playfair Display', Georgia, serif; margin: 17px 0 3px; }
+.rename-form { display: grid; gap: 9px; margin: 15px 0; }
+.rename-form .button { justify-self: start; }
+.character-actions { display: flex; justify-content: space-between; gap: 12px; }
+.class-name { color: #c69d5d; font-size: 11px; text-transform: capitalize; margin: 0 0 19px; }
+.health-label { display: flex; justify-content: space-between; margin-bottom: 7px; }
+.health-track { height: 5px; background: #343b35; border-radius: 5px; overflow: hidden; }
+.health-track i { display: block; height: 100%; background: #88a66d; }
+.attributes { display: flex; justify-content: space-between; margin: 17px 0; color: #8f968e; font-size: 9px; letter-spacing: .07em; }
+.attributes b { color: #e0ddd2; margin-left: 4px; }
+.remove-button { padding: 0; border: 0; background: none; color: #bf8377; font-size: 11px; }
+.remove-button:hover { color: #f3aa99; text-decoration: underline; }
+.game-section { margin-top: 54px; }
+.section-help { color: #9da198; font-size: 12px; line-height: 1.6; margin: -8px 0 17px; }
+.team-options { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 9px; }
+.team-option { display: flex; grid-template-columns: none; align-items: center; gap: 10px; padding: 13px; background: #191e1c; border: 1px solid #303730; border-radius: 6px; cursor: pointer; }
+.team-option.chosen { border-color: #a98248; background: #24241e; }
+.team-option input { width: 16px; accent-color: #d9ad67; }
+.team-option span { display: grid; gap: 4px; }
+.team-option b { font-size: 12px; color: #e8e2d7; }
+.team-option small { font-size: 10px; color: #93988f; text-transform: capitalize; }
+.team-save { margin-top: 12px; }
+.team-saved-notice { display: inline-block; margin: 0 0 0 12px; color: #a9cf9d; font-size: 12px; }
+.match-actions, .battle-tools { display: flex; flex-wrap: wrap; gap: 9px; }
+.outline { color: #e0d7c6; border: 1px solid #535348; background: transparent; }
+.outline:hover { background: #252b27; }
+.danger { color: #f0b3a4; border: 1px solid #72463f; background: transparent; }
+.danger:hover { background: #351f1c; }
+.available-list { margin-top: 22px; padding: 18px; background: #191e1c; border: 1px solid #303730; border-radius: 7px; }
+.available-list h3, .battle-card h3 { font: 600 20px 'Playfair Display', Georgia, serif; margin-bottom: 12px; }
+.available-match { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid #303730; color: #d7d3c8; font-size: 12px; }
+.battle-card { margin-top: 24px; background: #191e1c; border: 1px solid #3b4138; border-radius: 8px; padding: 20px; }
+.battle-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.battle-heading h3 { margin-bottom: 0; }
+.battle-tools .button { font-size: 10px; padding: 9px 11px; }
+.turn-banner { margin: 19px 0; padding: 12px; border-radius: 5px; color: #f0d5a3; background: #30291d; text-align: center; font-size: 13px; font-weight: 700; }
+.battle-teams { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.battle-teams h4, .action-history h4 { margin: 5px 0 9px; font-size: 11px; color: #d0a85f; letter-spacing: .1em; text-transform: uppercase; }
+.combatant { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 9px 0; border-bottom: 1px solid #303730; color: #e1ded4; font-size: 11px; }
+.combatant small { color: #959b92; text-transform: capitalize; margin-left: 5px; }
+.combatant b { font-size: 10px; color: #a8c18c; white-space: nowrap; }
+.combatant b.dead { color: #be786e; }
+.action-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); align-items: end; gap: 10px; margin-top: 19px; padding-top: 17px; border-top: 1px solid #303730; }
+.action-form label { font-size: 10px; }
+.action-form select { padding: 10px; font-size: 11px; }
+.action-form .button { min-height: 38px; }
+.action-history { max-height: 210px; overflow: auto; margin-top: 20px; padding-top: 13px; border-top: 1px solid #303730; }
+.action-history p { color: #aeb2a9; font-size: 11px; margin: 8px 0; }
+.action-history b { color: #e7dfce; }
+code { color: #e2bd78; font-size: 10px; overflow-wrap: anywhere; }
+footer { border-top: 1px solid #2a302d; padding: 22px 0; color: #777e76; text-align: center; font-size: 11px; letter-spacing: .04em; }
+footer span { color: #c99e59; margin-left: 5px; }
+@media (max-width: 620px) { .page-shell { width: min(100% - 28px, 1080px); } .topbar { height: 65px; } .top-note { font-size: 10px; } .intro { padding: 44px 0 26px; } .auth-card, .welcome-card { padding: 21px; } .stats-row { gap: 7px; margin-bottom: 36px; } .stat { padding: 13px 10px; } .stat span { font-size: 8px; } .stat strong { font-size: 24px; } .create-form, .profile-form { grid-template-columns: 1fr; } .create-form .button, .profile-form .button { width: 100%; } .welcome-card { align-items: flex-start; gap: 12px; flex-direction: column; } .battle-teams { grid-template-columns: 1fr; gap: 12px; } .battle-heading { align-items: flex-start; flex-direction: column; } .match-actions .button { flex: 1 1 100%; } .team-saved-notice { display: block; margin: 9px 0 0; } }
